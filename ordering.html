@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Online ordering for a restaurant · Theo Moralejo</title>
+<meta name="description" content="A restaurant ordering system with a storefront, receipt printing from the browser and delivery tools.">
+<link rel="canonical" href="https://theomoralejo.com.br/ordering.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theomoralejo.com.br/ordering.html">
+<meta property="og:title" content="Online ordering for a restaurant · Theo Moralejo">
+<meta property="og:description" content="A restaurant ordering system with a storefront, receipt printing from the browser and delivery tools.">
+<meta property="og:image" content="https://theomoralejo.com.br/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script src="lightbox.js" defer></script>
+</head>
+<body>
+<div class="page">
+<header class="top"><a class="name" href="index.html">Theo Moralejo</a><a class="button" href="mailto:theo@attriostudio.com">Email me</a></header>
+<main>
+<div class="case-head"><h1>Online ordering for a restaurant</h1><p>Customers ordered from their phones. In the restaurant, the same system printed the receipt, helped send out the drivers and tracked the money.</p><dl class="facts"><div><dt>Built with</dt><dd>React, Node.js, Express</dd></div><div><dt>Orders</dt><dd>More than 2,000</dd></div></dl></div>
+<div class="phones"><figure class="grape"><button type="button"><img src="img/ordering-storefront-menu-mobile.webp" width="780" height="1688" alt="Restaurant menu on a phone" fetchpriority="high"></button><figcaption>The menu.</figcaption></figure><figure class="grape"><button type="button"><img src="img/ordering-cart-mobile.webp" width="780" height="1688" alt="Shopping cart on a phone" loading="lazy"></button><figcaption>The cart.</figcaption></figure></div>
+<section class="text"><h2>Printing from a web page</h2><div><p>The restaurant had a small Bluetooth receipt printer, and the admin page talked to it straight from Chrome. Bluetooth only takes tiny packets reliably, so every receipt went over 20 bytes at a time.</p><p>The page checked for new orders every seven seconds and remembered what it had already printed, so one order didn't come out twice.</p></div></section>
+<figure class="grape"><button type="button"><img src="img/ordering-admin-orders-board.webp" srcset="img/ordering-admin-orders-board-960.webp 960w, img/ordering-admin-orders-board.webp 1440w" sizes="(max-width: 1080px) 94vw, 1000px" width="1440" height="900" alt="Orders board with drivers, order status and timers" loading="lazy"></button><figcaption>Open orders, who is driving and how long each one has been waiting.</figcaption></figure>
+<section class="text"><h2>Getting food out the door</h2><div><p>Waiting deliveries were grouped by area and ranked by urgency. The driver's screen could open the whole run in Google Maps, starting and ending at the restaurant.</p><p>Customers got a WhatsApp message when a pickup order was ready, or when their driver was nearly there.</p></div></section>
+<figure class="grape"><button type="button"><img src="img/ordering-admin-sales-dashboard.webp" srcset="img/ordering-admin-sales-dashboard-960.webp 960w, img/ordering-admin-sales-dashboard.webp 1440w" sizes="(max-width: 1080px) 94vw, 1000px" width="1440" height="900" alt="Sales dashboard with income, expenses and cash flow" loading="lazy"></button><figcaption>Sales, expenses and cash flow.</figcaption></figure>
+<figure class="grape"><button type="button"><img src="img/ordering-admin-customers.webp" srcset="img/ordering-admin-customers-960.webp 960w, img/ordering-admin-customers.webp 1440w" sizes="(max-width: 1080px) 94vw, 1000px" width="1440" height="900" alt="Customer list with frequent customers marked" loading="lazy"></button><figcaption>The customer list, with regulars marked.</figcaption></figure>
+<section class="text"><h2>The code that wasn't lost after all</h2><div><p>At one point the only front-end code around was a 1.8 MB file reverse-engineered from the live site. Then I found an old Git folder that looked broken. It was only missing an index, and rebuilding it brought back the original source.</p></div></section>
+<p class="note">The screens are in Portuguese because that's what their users speak. The customers, names and figures in them are sample data.</p>
+<nav class="next"><a href="crm.html">Next: the CRM</a><a href="index.html">All projects</a></nav>
+</main>
+</div>
+</body>
+</html>
